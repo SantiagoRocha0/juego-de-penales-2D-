@@ -1,0 +1,52 @@
+canvas {
+    display: block;
+    margin: auto;
+    border: 5px solid white;
+    background-color: #388e3c;
+    position: relative;
+    z-index: 1;
+  }
+  body {
+    margin: 0;
+    background: #4CAF50;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+    font-family: sans-serif;
+  }
+  #resultadoFinal, #seleccionEquipo {
+    position: absolute;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+  }
+  .oculto {
+    display: none;
+  }
+  .equipo {
+    width: 60px;
+    height: 60px;
+    border: none;
+    margin: 10px;
+    cursor: pointer;
+    border-radius: 10px;
+  }
+  .colombia {
+    background-color: yellow;
+  }
+  .argentina {
+    background-color: skyblue;
+  }
+  .opciones {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+  }
